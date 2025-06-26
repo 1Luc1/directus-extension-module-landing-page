@@ -26,8 +26,8 @@
 		"validate": "directus-extension validate"
 	},
 	"devDependencies": {
-		"@directus/extensions-sdk": "11.0.8",
-		"sass": "^1.77.5",
-		"vue": "^3.4.29"
+		"@directus/extensions-sdk": "14.0.0",
+		"sass": "^1.89.2",
+		"vue": "^3.5.17"
 	}
 }
