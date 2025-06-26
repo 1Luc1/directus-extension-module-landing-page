@@ -2,7 +2,7 @@
 	"name": "directus-extension-module-landing-page",
 	"description": "Please enter a description for your extension",
 	"icon": "extension",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"license": "GPL-3.0",
 	"keywords": [
 		"directus",
