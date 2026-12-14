@@ -63,8 +63,10 @@ async function render_page(page) {
     fetch_all_pages();
     var response;
     try {
+      const basePath = window.location.pathname.split('/admin')[0];
+
       const rsp = await fetch(
-        `/items/pages/${page}?fields=slug,translations.title,translations.content&deep={"translations":{"_filter":{"languages_code":{"_contains":"${current_language.value}"}}}}`,
+        `${basePath}/items/pages/${page}?fields=slug,translations.title,translations.content&deep={"translations":{"_filter":{"languages_code":{"_contains":"${current_language.value}"}}}}`,
         { credentials: "omit" }
       );
       response = await rsp.json();
